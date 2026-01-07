@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋 I'm Anshul Verma
 
-<!--
-**anshulverma11/anshulverma11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd Year Computer Science Student  
+💻 Languages: C | C++ | Java  
+📘 Currently learning Data Structures & Algorithms  
+🚀 Building projects, improving problem-solving, and learning in public  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- C Programming (Pointers, Structures, File Handling)
+- C++ (OOP,Basic DSA)
+- Java (OOP)
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- Student Management System – C++
+- Library Management System – Java
+
+## 🌱 Current Goals
+- Strengthen DSA fundamentals
+- Write clean and readable code
+- Build practical projects
+- Secure an internship opportunity
+
+📫 Reach me at:  
+- LinkedIn: www.linkedin.com/in/
+lessgoooo
+  
+- Email: anshulverma092@email.com
